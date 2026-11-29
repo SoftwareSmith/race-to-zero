@@ -2196,6 +2196,10 @@
       {
         "date": "2026-11-27",
         "count": 11
+      },
+      {
+        "date": "2026-11-28",
+        "count": 1
       }
     ],
     "createdSeries": [
@@ -4778,13 +4782,17 @@
       {
         "date": "2026-11-27",
         "count": 9
+      },
+      {
+        "date": "2026-11-28",
+        "count": 1
       }
     ],
-    "doneCount": 2457,
+    "doneCount": 2458,
     "firstBugDate": "2023-09-18",
     "openAgeDistribution": [
       {
-        "count": 81,
+        "count": 80,
         "label": "0-7d"
       },
       {
@@ -4792,7 +4800,7 @@
         "label": "8-30d"
       },
       {
-        "count": 47,
+        "count": 48,
         "label": "31-90d"
       },
       {
@@ -7591,6 +7599,10 @@
       {
         "date": "2026-11-27",
         "count": 386
+      },
+      {
+        "date": "2026-11-28",
+        "count": 386
       }
     ],
     "statusDistribution": [
@@ -9053,6 +9065,10 @@
         },
         {
           "date": "2026-11-19",
+          "count": 1
+        },
+        {
+          "date": "2026-11-28",
           "count": 1
         }
       ],
@@ -10892,9 +10908,13 @@
         {
           "date": "2026-11-27",
           "count": 1
+        },
+        {
+          "date": "2026-11-28",
+          "count": 1
         }
       ],
-      "doneCount": 761,
+      "doneCount": 762,
       "firstBugDate": "2023-10-26",
       "openAgeDistribution": [
         {
@@ -10902,11 +10922,11 @@
           "label": "0-7d"
         },
         {
-          "count": 14,
+          "count": 13,
           "label": "8-30d"
         },
         {
-          "count": 6,
+          "count": 7,
           "label": "31-90d"
         },
         {
@@ -13132,6 +13152,10 @@
         },
         {
           "date": "2026-11-27",
+          "count": 108
+        },
+        {
+          "date": "2026-11-28",
           "count": 108
         }
       ],
@@ -18112,11 +18136,11 @@
       "firstBugDate": "2024-04-19",
       "openAgeDistribution": [
         {
-          "count": 63,
+          "count": 62,
           "label": "0-7d"
         },
         {
-          "count": 49,
+          "count": 50,
           "label": "8-30d"
         },
         {
@@ -23926,8 +23950,8 @@
       ]
     }
   },
-  "generatedAt": "2026-11-28T00:06:33.257Z",
-  "lastUpdated": "2026-11-28T00:06:33.257Z",
+  "generatedAt": "2026-11-29T00:07:58.605Z",
+  "lastUpdated": "2026-11-29T00:07:58.605Z",
   "teamKeys": [
     "CP",
     "PF",
