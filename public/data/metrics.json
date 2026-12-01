@@ -2200,6 +2200,10 @@
       {
         "date": "2026-11-28",
         "count": 1
+      },
+      {
+        "date": "2026-11-30",
+        "count": 41
       }
     ],
     "createdSeries": [
@@ -4790,25 +4794,29 @@
       {
         "date": "2026-11-29",
         "count": 3
+      },
+      {
+        "date": "2026-11-30",
+        "count": 11
       }
     ],
-    "doneCount": 2458,
+    "doneCount": 2497,
     "firstBugDate": "2023-09-18",
     "openAgeDistribution": [
       {
-        "count": 75,
+        "count": 57,
         "label": "0-7d"
       },
       {
-        "count": 99,
+        "count": 89,
         "label": "8-30d"
       },
       {
-        "count": 48,
+        "count": 47,
         "label": "31-90d"
       },
       {
-        "count": 45,
+        "count": 44,
         "label": "91-180d"
       },
       {
@@ -4822,23 +4830,23 @@
         "label": "Urgent"
       },
       {
-        "count": 34,
+        "count": 29,
         "label": "High"
       },
       {
-        "count": 110,
+        "count": 100,
         "label": "Medium"
       },
       {
-        "count": 160,
+        "count": 152,
         "label": "Low"
       },
       {
-        "count": 84,
+        "count": 77,
         "label": "Unspecified"
       }
     ],
-    "remainingBugs": 389,
+    "remainingBugs": 359,
     "remainingSeries": [
       {
         "date": "2023-09-18",
@@ -7611,19 +7619,23 @@
       {
         "date": "2026-11-29",
         "count": 389
+      },
+      {
+        "date": "2026-11-30",
+        "count": 359
       }
     ],
     "statusDistribution": [
       {
-        "count": 238,
+        "count": 239,
         "label": "Backlog"
       },
       {
-        "count": 80,
+        "count": 76,
         "label": "Triage"
       },
       {
-        "count": 63,
+        "count": 68,
         "label": "Todo"
       },
       {
@@ -7631,11 +7643,11 @@
         "label": "In progress"
       },
       {
-        "count": 42,
+        "count": 24,
         "label": "In review"
       },
       {
-        "count": 22,
+        "count": 9,
         "label": "Deploy ready"
       },
       {
@@ -9078,6 +9090,10 @@
         {
           "date": "2026-11-28",
           "count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 5
         }
       ],
       "createdSeries": [
@@ -10914,27 +10930,27 @@
           "count": 1
         },
         {
-          "date": "2026-11-27",
-          "count": 1
-        },
-        {
           "date": "2026-11-28",
           "count": 1
         },
         {
           "date": "2026-11-29",
           "count": 2
+        },
+        {
+          "date": "2026-11-30",
+          "count": 1
         }
       ],
-      "doneCount": 762,
+      "doneCount": 765,
       "firstBugDate": "2023-10-26",
       "openAgeDistribution": [
         {
-          "count": 6,
+          "count": 4,
           "label": "0-7d"
         },
         {
-          "count": 13,
+          "count": 11,
           "label": "8-30d"
         },
         {
@@ -10942,7 +10958,7 @@
           "label": "31-90d"
         },
         {
-          "count": 12,
+          "count": 11,
           "label": "91-180d"
         },
         {
@@ -10956,15 +10972,15 @@
           "label": "Urgent"
         },
         {
-          "count": 15,
+          "count": 14,
           "label": "High"
         },
         {
-          "count": 27,
+          "count": 24,
           "label": "Medium"
         },
         {
-          "count": 48,
+          "count": 47,
           "label": "Low"
         },
         {
@@ -10972,7 +10988,7 @@
           "label": "Unspecified"
         }
       ],
-      "remainingBugs": 109,
+      "remainingBugs": 104,
       "remainingSeries": [
         {
           "date": "2023-10-26",
@@ -13163,25 +13179,25 @@
           "count": 106
         },
         {
-          "date": "2026-11-27",
-          "count": 107
-        },
-        {
           "date": "2026-11-28",
-          "count": 107
+          "count": 106
         },
         {
           "date": "2026-11-29",
-          "count": 109
+          "count": 108
+        },
+        {
+          "date": "2026-11-30",
+          "count": 104
         }
       ],
       "statusDistribution": [
         {
-          "count": 61,
+          "count": 62,
           "label": "Backlog"
         },
         {
-          "count": 63,
+          "count": 59,
           "label": "Triage"
         },
         {
@@ -13193,11 +13209,11 @@
           "label": "In progress"
         },
         {
-          "count": 5,
+          "count": 3,
           "label": "In review"
         },
         {
-          "count": 1,
+          "count": 2,
           "label": "Deploy ready"
         },
         {
@@ -13867,6 +13883,10 @@
         {
           "date": "2026-11-27",
           "count": 2
+        },
+        {
+          "date": "2026-11-30",
+          "count": 1
         }
       ],
       "createdSeries": [
@@ -14633,13 +14653,17 @@
         {
           "date": "2026-11-26",
           "count": 2
+        },
+        {
+          "date": "2026-11-30",
+          "count": 2
         }
       ],
-      "doneCount": 253,
+      "doneCount": 254,
       "firstBugDate": "2025-01-21",
       "openAgeDistribution": [
         {
-          "count": 0,
+          "count": 1,
           "label": "0-7d"
         },
         {
@@ -14669,7 +14693,7 @@
           "label": "High"
         },
         {
-          "count": 9,
+          "count": 10,
           "label": "Medium"
         },
         {
@@ -14681,7 +14705,7 @@
           "label": "Unspecified"
         }
       ],
-      "remainingBugs": 25,
+      "remainingBugs": 26,
       "remainingSeries": [
         {
           "date": "2025-01-21",
@@ -15694,6 +15718,10 @@
         {
           "date": "2026-11-27",
           "count": 25
+        },
+        {
+          "date": "2026-11-30",
+          "count": 26
         }
       ],
       "statusDistribution": [
@@ -15714,7 +15742,7 @@
           "label": "In progress"
         },
         {
-          "count": 3,
+          "count": 4,
           "label": "In review"
         },
         {
@@ -16840,6 +16868,10 @@
         {
           "date": "2026-11-27",
           "count": 9
+        },
+        {
+          "date": "2026-11-30",
+          "count": 27
         }
       ],
       "createdSeries": [
@@ -18150,21 +18182,25 @@
         {
           "date": "2026-11-29",
           "count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 7
         }
       ],
-      "doneCount": 694,
+      "doneCount": 721,
       "firstBugDate": "2024-04-19",
       "openAgeDistribution": [
         {
-          "count": 56,
+          "count": 41,
           "label": "0-7d"
         },
         {
-          "count": 57,
+          "count": 53,
           "label": "8-30d"
         },
         {
-          "count": 17,
+          "count": 16,
           "label": "31-90d"
         },
         {
@@ -18182,23 +18218,23 @@
           "label": "Urgent"
         },
         {
-          "count": 11,
+          "count": 8,
           "label": "High"
         },
         {
-          "count": 43,
+          "count": 37,
           "label": "Medium"
         },
         {
-          "count": 69,
+          "count": 65,
           "label": "Low"
         },
         {
-          "count": 44,
+          "count": 37,
           "label": "Unspecified"
         }
       ],
-      "remainingBugs": 167,
+      "remainingBugs": 147,
       "remainingSeries": [
         {
           "date": "2024-04-19",
@@ -19707,11 +19743,15 @@
         {
           "date": "2026-11-29",
           "count": 167
+        },
+        {
+          "date": "2026-11-30",
+          "count": 147
         }
       ],
       "statusDistribution": [
         {
-          "count": 86,
+          "count": 85,
           "label": "Backlog"
         },
         {
@@ -19719,7 +19759,7 @@
           "label": "Triage"
         },
         {
-          "count": 45,
+          "count": 49,
           "label": "Todo"
         },
         {
@@ -19727,11 +19767,11 @@
           "label": "In progress"
         },
         {
-          "count": 21,
+          "count": 13,
           "label": "In review"
         },
         {
-          "count": 21,
+          "count": 6,
           "label": "Deploy ready"
         },
         {
@@ -20925,6 +20965,10 @@
         {
           "date": "2026-11-26",
           "count": 4
+        },
+        {
+          "date": "2026-11-30",
+          "count": 8
         }
       ],
       "createdSeries": [
@@ -22294,18 +22338,22 @@
         },
         {
           "date": "2026-11-27",
-          "count": 3
+          "count": 4
+        },
+        {
+          "date": "2026-11-30",
+          "count": 1
         }
       ],
-      "doneCount": 749,
+      "doneCount": 757,
       "firstBugDate": "2023-09-18",
       "openAgeDistribution": [
         {
-          "count": 13,
+          "count": 11,
           "label": "0-7d"
         },
         {
-          "count": 28,
+          "count": 24,
           "label": "8-30d"
         },
         {
@@ -22327,15 +22375,15 @@
           "label": "Urgent"
         },
         {
-          "count": 5,
+          "count": 4,
           "label": "High"
         },
         {
-          "count": 31,
+          "count": 29,
           "label": "Medium"
         },
         {
-          "count": 34,
+          "count": 31,
           "label": "Low"
         },
         {
@@ -22343,7 +22391,7 @@
           "label": "Unspecified"
         }
       ],
-      "remainingBugs": 88,
+      "remainingBugs": 82,
       "remainingSeries": [
         {
           "date": "2023-09-18",
@@ -23939,12 +23987,16 @@
         },
         {
           "date": "2026-11-27",
-          "count": 88
+          "count": 89
+        },
+        {
+          "date": "2026-11-30",
+          "count": 82
         }
       ],
       "statusDistribution": [
         {
-          "count": 69,
+          "count": 70,
           "label": "Backlog"
         },
         {
@@ -23952,7 +24004,7 @@
           "label": "Triage"
         },
         {
-          "count": 13,
+          "count": 14,
           "label": "Todo"
         },
         {
@@ -23960,11 +24012,11 @@
           "label": "In progress"
         },
         {
-          "count": 13,
+          "count": 4,
           "label": "In review"
         },
         {
-          "count": 0,
+          "count": 1,
           "label": "Deploy ready"
         },
         {
@@ -23974,8 +24026,8 @@
       ]
     }
   },
-  "generatedAt": "2026-11-30T00:07:57.652Z",
-  "lastUpdated": "2026-11-30T00:07:57.652Z",
+  "generatedAt": "2026-12-01T00:08:43.503Z",
+  "lastUpdated": "2026-12-01T00:08:43.503Z",
   "teamKeys": [
     "CP",
     "PF",
