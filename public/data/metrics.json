@@ -4844,15 +4844,15 @@
         "label": "8-30d"
       },
       {
-        "count": 47,
+        "count": 46,
         "label": "31-90d"
       },
       {
-        "count": 43,
+        "count": 42,
         "label": "91-180d"
       },
       {
-        "count": 123,
+        "count": 125,
         "label": "181d+"
       }
     ],
@@ -7687,11 +7687,11 @@
         "label": "Todo"
       },
       {
-        "count": 16,
+        "count": 15,
         "label": "In progress"
       },
       {
-        "count": 19,
+        "count": 20,
         "label": "In review"
       },
       {
@@ -14775,11 +14775,11 @@
           "label": "31-90d"
         },
         {
-          "count": 5,
+          "count": 4,
           "label": "91-180d"
         },
         {
-          "count": 13,
+          "count": 14,
           "label": "181d+"
         }
       ],
@@ -18344,11 +18344,11 @@
           "label": "8-30d"
         },
         {
-          "count": 15,
+          "count": 14,
           "label": "31-90d"
         },
         {
-          "count": 18,
+          "count": 19,
           "label": "91-180d"
         },
         {
@@ -19923,11 +19923,11 @@
           "label": "Todo"
         },
         {
-          "count": 1,
+          "count": 0,
           "label": "In progress"
         },
         {
-          "count": 8,
+          "count": 9,
           "label": "In review"
         },
         {
@@ -22549,11 +22549,11 @@
           "label": "31-90d"
         },
         {
-          "count": 8,
+          "count": 7,
           "label": "91-180d"
         },
         {
-          "count": 23,
+          "count": 24,
           "label": "181d+"
         }
       ],
@@ -24230,8 +24230,8 @@
       ]
     }
   },
-  "generatedAt": "2026-12-05T00:07:04.500Z",
-  "lastUpdated": "2026-12-05T00:07:04.500Z",
+  "generatedAt": "2026-12-06T00:07:39.976Z",
+  "lastUpdated": "2026-12-06T00:07:39.977Z",
   "teamKeys": [
     "CP",
     "PF",
