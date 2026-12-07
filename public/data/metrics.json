@@ -2220,6 +2220,10 @@
       {
         "date": "2026-12-04",
         "count": 9
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
       }
     ],
     "createdSeries": [
@@ -4836,19 +4840,19 @@
     "firstBugDate": "2023-09-18",
     "openAgeDistribution": [
       {
-        "count": 36,
+        "count": 35,
         "label": "0-7d"
       },
       {
-        "count": 102,
+        "count": 101,
         "label": "8-30d"
       },
       {
-        "count": 46,
+        "count": 45,
         "label": "31-90d"
       },
       {
-        "count": 42,
+        "count": 44,
         "label": "91-180d"
       },
       {
@@ -4870,7 +4874,7 @@
         "label": "Medium"
       },
       {
-        "count": 177,
+        "count": 176,
         "label": "Low"
       },
       {
@@ -4878,7 +4882,7 @@
         "label": "Unspecified"
       }
     ],
-    "remainingBugs": 351,
+    "remainingBugs": 350,
     "remainingSeries": [
       {
         "date": "2023-09-18",
@@ -7671,6 +7675,10 @@
       {
         "date": "2026-12-04",
         "count": 351
+      },
+      {
+        "date": "2026-12-06",
+        "count": 350
       }
     ],
     "statusDistribution": [
@@ -7683,7 +7691,7 @@
         "label": "Triage"
       },
       {
-        "count": 70,
+        "count": 69,
         "label": "Todo"
       },
       {
@@ -11010,7 +11018,7 @@
       "firstBugDate": "2023-10-26",
       "openAgeDistribution": [
         {
-          "count": 1,
+          "count": 0,
           "label": "0-7d"
         },
         {
@@ -11018,7 +11026,7 @@
           "label": "8-30d"
         },
         {
-          "count": 7,
+          "count": 8,
           "label": "31-90d"
         },
         {
@@ -17000,6 +17008,10 @@
         {
           "date": "2026-12-04",
           "count": 3
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1
         }
       ],
       "createdSeries": [
@@ -18340,15 +18352,15 @@
           "label": "0-7d"
         },
         {
-          "count": 69,
+          "count": 68,
           "label": "8-30d"
         },
         {
-          "count": 14,
+          "count": 13,
           "label": "31-90d"
         },
         {
-          "count": 19,
+          "count": 20,
           "label": "91-180d"
         },
         {
@@ -18370,7 +18382,7 @@
           "label": "Medium"
         },
         {
-          "count": 87,
+          "count": 86,
           "label": "Low"
         },
         {
@@ -18378,7 +18390,7 @@
           "label": "Unspecified"
         }
       ],
-      "remainingBugs": 132,
+      "remainingBugs": 131,
       "remainingSeries": [
         {
           "date": "2024-04-19",
@@ -19907,6 +19919,10 @@
         {
           "date": "2026-12-04",
           "count": 132
+        },
+        {
+          "date": "2026-12-06",
+          "count": 131
         }
       ],
       "statusDistribution": [
@@ -19919,7 +19935,7 @@
           "label": "Triage"
         },
         {
-          "count": 50,
+          "count": 49,
           "label": "Todo"
         },
         {
@@ -22545,11 +22561,11 @@
           "label": "8-30d"
         },
         {
-          "count": 19,
+          "count": 18,
           "label": "31-90d"
         },
         {
-          "count": 7,
+          "count": 8,
           "label": "91-180d"
         },
         {
@@ -24230,8 +24246,8 @@
       ]
     }
   },
-  "generatedAt": "2026-12-06T00:07:39.976Z",
-  "lastUpdated": "2026-12-06T00:07:39.977Z",
+  "generatedAt": "2026-12-07T00:07:43.827Z",
+  "lastUpdated": "2026-12-07T00:07:43.828Z",
   "teamKeys": [
     "CP",
     "PF",
