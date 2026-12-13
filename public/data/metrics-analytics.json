@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T00:08:05.085Z",
-  "lastUpdated": "2026-12-12T00:08:05.085Z",
+  "generatedAt": "2026-12-13T00:09:06.348Z",
+  "lastUpdated": "2026-12-13T00:09:06.349Z",
   "bugs": [
     {
       "archivedAt": "2026-11-28",
@@ -37950,7 +37950,7 @@
       "updatedAt": "2026-09-07"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-12",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-08-28",
