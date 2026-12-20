@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:06:17.332Z",
-  "lastUpdated": "2026-12-19T00:06:17.332Z",
+  "generatedAt": "2026-12-20T00:07:03.141Z",
+  "lastUpdated": "2026-12-20T00:07:03.142Z",
   "bugs": [
     {
       "archivedAt": "2026-11-28",
@@ -35698,7 +35698,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "CP",
-      "updatedAt": "2026-12-09"
+      "updatedAt": "2026-12-19"
     },
     {
       "archivedAt": "2026-09-11",
@@ -36182,7 +36182,7 @@
       "updatedAt": "2026-11-28"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-19",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-07-29",
@@ -36351,7 +36351,7 @@
       "updatedAt": "2026-09-13"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-19",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-08-03",
@@ -36517,7 +36517,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-08-28"
+      "updatedAt": "2026-12-19"
     },
     {
       "archivedAt": "2026-12-03",
@@ -36637,7 +36637,7 @@
       "updatedAt": "2026-08-07"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-19",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-08-06",
@@ -41005,7 +41005,7 @@
       "updatedAt": "2026-10-15"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-19",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-10-16",
@@ -43072,7 +43072,7 @@
       "updatedAt": "2026-11-24"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-19",
       "autoClosedAt": null,
       "canceledAt": "2026-11-18",
       "createdAt": "2026-11-17",
@@ -43436,7 +43436,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-19",
       "autoClosedAt": null,
       "canceledAt": "2026-11-19",
       "createdAt": "2026-11-19",
@@ -45604,7 +45604,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-19"
     },
     {
       "archivedAt": null,
@@ -45617,7 +45617,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-19"
     },
     {
       "archivedAt": null,
@@ -47424,7 +47424,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-19"
     }
   ]
 }
