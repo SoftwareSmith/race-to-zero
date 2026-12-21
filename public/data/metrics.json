@@ -4920,15 +4920,15 @@
     "firstBugDate": "2023-09-18",
     "openAgeDistribution": [
       {
-        "count": 55,
+        "count": 54,
         "label": "0-7d"
       },
       {
-        "count": 61,
+        "count": 60,
         "label": "8-30d"
       },
       {
-        "count": 65,
+        "count": 67,
         "label": "31-90d"
       },
       {
@@ -18620,7 +18620,7 @@
       "firstBugDate": "2024-04-19",
       "openAgeDistribution": [
         {
-          "count": 29,
+          "count": 28,
           "label": "0-7d"
         },
         {
@@ -18628,7 +18628,7 @@
           "label": "8-30d"
         },
         {
-          "count": 22,
+          "count": 23,
           "label": "31-90d"
         },
         {
@@ -22937,11 +22937,11 @@
           "label": "0-7d"
         },
         {
-          "count": 20,
+          "count": 19,
           "label": "8-30d"
         },
         {
-          "count": 22,
+          "count": 23,
           "label": "31-90d"
         },
         {
@@ -24666,8 +24666,8 @@
       ]
     }
   },
-  "generatedAt": "2026-12-20T00:07:03.141Z",
-  "lastUpdated": "2026-12-20T00:07:03.142Z",
+  "generatedAt": "2026-12-21T00:07:12.849Z",
+  "lastUpdated": "2026-12-21T00:07:12.849Z",
   "teamKeys": [
     "CP",
     "PF",
