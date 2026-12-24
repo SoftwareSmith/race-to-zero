@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T00:06:16.610Z",
-  "lastUpdated": "2026-12-23T00:06:16.611Z",
+  "generatedAt": "2026-12-24T00:06:30.746Z",
+  "lastUpdated": "2026-12-24T00:06:30.746Z",
   "bugs": [
     {
       "archivedAt": "2026-11-28",
@@ -35698,7 +35698,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "CP",
-      "updatedAt": "2026-12-19"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": "2026-09-11",
@@ -41772,7 +41772,7 @@
       "updatedAt": "2026-12-11"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-23",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-03",
@@ -41880,13 +41880,13 @@
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-04",
-      "completedAt": null,
+      "completedAt": "2026-12-23",
       "dueDate": "2026-12-16",
       "priority": 4,
-      "stateName": "In Review",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": "2026-12-06",
@@ -44785,7 +44785,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-12-17"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -44798,7 +44798,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -44811,20 +44811,20 @@
       "stateName": "Canceled",
       "stateType": "canceled",
       "teamKey": "T1",
-      "updatedAt": "2026-12-06"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-24",
-      "completedAt": null,
+      "completedAt": "2026-12-23",
       "dueDate": null,
       "priority": 3,
-      "stateName": "In Review",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -44902,7 +44902,7 @@
       "stateName": "Backlog",
       "stateType": "backlog",
       "teamKey": "T1",
-      "updatedAt": "2026-11-25"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -44993,7 +44993,7 @@
       "stateName": "Backlog",
       "stateType": "backlog",
       "teamKey": "T1",
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -45006,7 +45006,7 @@
       "stateName": "Backlog",
       "stateType": "backlog",
       "teamKey": "T1",
-      "updatedAt": "2026-11-25"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -45195,13 +45195,13 @@
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-26",
-      "completedAt": null,
+      "completedAt": "2026-12-23",
       "dueDate": null,
       "priority": 4,
-      "stateName": "Ready to deploy",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -45965,10 +45965,10 @@
       "completedAt": null,
       "dueDate": null,
       "priority": 2,
-      "stateName": "In Review",
+      "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -46605,7 +46605,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -46797,10 +46797,10 @@
       "completedAt": null,
       "dueDate": null,
       "priority": 2,
-      "stateName": "In Review",
+      "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -46833,13 +46833,13 @@
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-12-15",
-      "completedAt": null,
+      "completedAt": "2026-12-23",
       "dueDate": null,
       "priority": 4,
-      "stateName": "Ready to deploy",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -46849,10 +46849,10 @@
       "completedAt": null,
       "dueDate": null,
       "priority": 3,
-      "stateName": "In Review",
+      "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47067,13 +47067,13 @@
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-12-16",
-      "completedAt": null,
+      "completedAt": "2026-12-23",
       "dueDate": null,
       "priority": 4,
-      "stateName": "In Review",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47320,20 +47320,20 @@
       "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-12-18",
-      "completedAt": null,
+      "completedAt": "2026-12-23",
       "dueDate": null,
       "priority": 0,
-      "stateName": "In Review",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47431,13 +47431,13 @@
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-12-21",
-      "completedAt": null,
+      "completedAt": "2026-12-23",
       "dueDate": null,
       "priority": 0,
-      "stateName": "Ready to deploy",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47489,7 +47489,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47512,10 +47512,10 @@
       "completedAt": null,
       "dueDate": null,
       "priority": 3,
-      "stateName": "In Review",
+      "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47525,10 +47525,10 @@
       "completedAt": null,
       "dueDate": null,
       "priority": 2,
-      "stateName": "Todo",
-      "stateType": "unstarted",
+      "stateName": "Ready to deploy",
+      "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47616,10 +47616,10 @@
       "completedAt": null,
       "dueDate": null,
       "priority": 3,
-      "stateName": "Backlog",
-      "stateType": "backlog",
+      "stateName": "In Review",
+      "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47758,11 +47758,11 @@
       "createdAt": "2026-12-22",
       "completedAt": null,
       "dueDate": null,
-      "priority": 0,
+      "priority": 4,
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47775,7 +47775,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-23"
     },
     {
       "archivedAt": null,
@@ -47841,6 +47841,136 @@
       "stateType": "started",
       "teamKey": "CP",
       "updatedAt": "2026-12-22"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 4,
+      "stateName": "Todo",
+      "stateType": "unstarted",
+      "teamKey": "T1",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 4,
+      "stateName": "Backlog",
+      "stateType": "backlog",
+      "teamKey": "T1",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 2,
+      "stateName": "Backlog",
+      "stateType": "backlog",
+      "teamKey": "TA",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 0,
+      "stateName": "Backlog",
+      "stateType": "backlog",
+      "teamKey": "TA",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 4,
+      "stateName": "Todo",
+      "stateType": "unstarted",
+      "teamKey": "TA",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 1,
+      "stateName": "Backlog",
+      "stateType": "backlog",
+      "teamKey": "TA",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 2,
+      "stateName": "Backlog",
+      "stateType": "backlog",
+      "teamKey": "TA",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 4,
+      "stateName": "Backlog",
+      "stateType": "backlog",
+      "teamKey": "TA",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 4,
+      "stateName": "Todo",
+      "stateType": "unstarted",
+      "teamKey": "TA",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-23",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 0,
+      "stateName": "Backlog",
+      "stateType": "backlog",
+      "teamKey": "T1",
+      "updatedAt": "2026-12-23"
     }
   ]
 }
