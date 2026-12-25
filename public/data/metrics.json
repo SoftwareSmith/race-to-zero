@@ -2272,6 +2272,10 @@
       {
         "date": "2026-12-23",
         "count": 7
+      },
+      {
+        "date": "2026-12-24",
+        "count": 1
       }
     ],
     "createdSeries": [
@@ -4938,21 +4942,25 @@
       {
         "date": "2026-12-23",
         "count": 10
+      },
+      {
+        "date": "2026-12-24",
+        "count": 2
       }
     ],
-    "doneCount": 2650,
+    "doneCount": 2651,
     "firstBugDate": "2023-09-18",
     "openAgeDistribution": [
       {
-        "count": 53,
+        "count": 46,
         "label": "0-7d"
       },
       {
-        "count": 71,
+        "count": 77,
         "label": "8-30d"
       },
       {
-        "count": 64,
+        "count": 66,
         "label": "31-90d"
       },
       {
@@ -4974,7 +4982,7 @@
         "label": "High"
       },
       {
-        "count": 91,
+        "count": 92,
         "label": "Medium"
       },
       {
@@ -4986,7 +4994,7 @@
         "label": "Unspecified"
       }
     ],
-    "remainingBugs": 368,
+    "remainingBugs": 369,
     "remainingSeries": [
       {
         "date": "2023-09-18",
@@ -7839,6 +7847,10 @@
       {
         "date": "2026-12-23",
         "count": 368
+      },
+      {
+        "date": "2026-12-24",
+        "count": 369
       }
     ],
     "statusDistribution": [
@@ -7859,7 +7871,7 @@
         "label": "In progress"
       },
       {
-        "count": 33,
+        "count": 34,
         "label": "In review"
       },
       {
@@ -11210,11 +11222,11 @@
       "firstBugDate": "2023-10-26",
       "openAgeDistribution": [
         {
-          "count": 3,
+          "count": 1,
           "label": "0-7d"
         },
         {
-          "count": 1,
+          "count": 3,
           "label": "8-30d"
         },
         {
@@ -14219,6 +14231,10 @@
         {
           "date": "2026-12-21",
           "count": 1
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
       "createdSeries": [
@@ -15001,13 +15017,17 @@
         {
           "date": "2026-12-07",
           "count": 2
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2
         }
       ],
-      "doneCount": 263,
+      "doneCount": 264,
       "firstBugDate": "2025-01-21",
       "openAgeDistribution": [
         {
-          "count": 0,
+          "count": 1,
           "label": "0-7d"
         },
         {
@@ -15037,7 +15057,7 @@
           "label": "High"
         },
         {
-          "count": 8,
+          "count": 9,
           "label": "Medium"
         },
         {
@@ -15049,7 +15069,7 @@
           "label": "Unspecified"
         }
       ],
-      "remainingBugs": 23,
+      "remainingBugs": 24,
       "remainingSeries": [
         {
           "date": "2025-01-21",
@@ -16094,6 +16114,10 @@
         {
           "date": "2026-12-21",
           "count": 23
+        },
+        {
+          "date": "2026-12-24",
+          "count": 24
         }
       ],
       "statusDistribution": [
@@ -16114,7 +16138,7 @@
           "label": "In progress"
         },
         {
-          "count": 3,
+          "count": 4,
           "label": "In review"
         },
         {
@@ -18704,15 +18728,15 @@
       "firstBugDate": "2024-04-19",
       "openAgeDistribution": [
         {
-          "count": 33,
+          "count": 30,
           "label": "0-7d"
         },
         {
-          "count": 49,
+          "count": 51,
           "label": "8-30d"
         },
         {
-          "count": 23,
+          "count": 24,
           "label": "31-90d"
         },
         {
@@ -23053,15 +23077,15 @@
       "firstBugDate": "2023-09-18",
       "openAgeDistribution": [
         {
-          "count": 17,
+          "count": 14,
           "label": "0-7d"
         },
         {
-          "count": 21,
+          "count": 23,
           "label": "8-30d"
         },
         {
-          "count": 23,
+          "count": 24,
           "label": "31-90d"
         },
         {
@@ -24798,8 +24822,8 @@
       ]
     }
   },
-  "generatedAt": "2026-12-24T00:06:30.746Z",
-  "lastUpdated": "2026-12-24T00:06:30.746Z",
+  "generatedAt": "2026-12-25T00:06:36.034Z",
+  "lastUpdated": "2026-12-25T00:06:36.034Z",
   "teamKeys": [
     "CP",
     "PF",
