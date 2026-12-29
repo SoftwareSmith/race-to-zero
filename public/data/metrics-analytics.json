@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T00:07:45.436Z",
-  "lastUpdated": "2026-12-28T00:07:45.436Z",
+  "generatedAt": "2026-12-29T00:06:40.072Z",
+  "lastUpdated": "2026-12-29T00:06:40.072Z",
   "bugs": [
     {
       "archivedAt": "2026-11-28",
@@ -40836,7 +40836,7 @@
       "updatedAt": "2026-12-24"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-28",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-10-13",
@@ -40846,7 +40846,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "archivedAt": "2026-12-17",

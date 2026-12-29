@@ -4956,11 +4956,11 @@
     "firstBugDate": "2023-09-18",
     "openAgeDistribution": [
       {
-        "count": 39,
+        "count": 25,
         "label": "0-7d"
       },
       {
-        "count": 73,
+        "count": 87,
         "label": "8-30d"
       },
       {
@@ -4968,11 +4968,11 @@
         "label": "31-90d"
       },
       {
-        "count": 50,
+        "count": 48,
         "label": "91-180d"
       },
       {
-        "count": 130,
+        "count": 132,
         "label": "181d+"
       }
     ],
@@ -11242,11 +11242,11 @@
           "label": "31-90d"
         },
         {
-          "count": 13,
+          "count": 12,
           "label": "91-180d"
         },
         {
-          "count": 71,
+          "count": 72,
           "label": "181d+"
         }
       ],
@@ -18736,11 +18736,11 @@
       "firstBugDate": "2024-04-19",
       "openAgeDistribution": [
         {
-          "count": 28,
+          "count": 16,
           "label": "0-7d"
         },
         {
-          "count": 46,
+          "count": 58,
           "label": "8-30d"
         },
         {
@@ -23089,11 +23089,11 @@
       "firstBugDate": "2023-09-18",
       "openAgeDistribution": [
         {
-          "count": 9,
+          "count": 7,
           "label": "0-7d"
         },
         {
-          "count": 24,
+          "count": 26,
           "label": "8-30d"
         },
         {
@@ -23101,11 +23101,11 @@
           "label": "31-90d"
         },
         {
-          "count": 13,
+          "count": 12,
           "label": "91-180d"
         },
         {
-          "count": 25,
+          "count": 26,
           "label": "181d+"
         }
       ],
@@ -24838,8 +24838,8 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T00:07:45.436Z",
-  "lastUpdated": "2026-12-28T00:07:45.436Z",
+  "generatedAt": "2026-12-29T00:06:40.072Z",
+  "lastUpdated": "2026-12-29T00:06:40.072Z",
   "teamKeys": [
     "CP",
     "PF",
