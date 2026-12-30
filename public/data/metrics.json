@@ -2280,6 +2280,10 @@
       {
         "date": "2026-12-25",
         "count": 1
+      },
+      {
+        "date": "2026-12-29",
+        "count": 2
       }
     ],
     "createdSeries": [
@@ -4950,25 +4954,29 @@
       {
         "date": "2026-12-24",
         "count": 2
+      },
+      {
+        "date": "2026-12-29",
+        "count": 2
       }
     ],
-    "doneCount": 2651,
+    "doneCount": 2653,
     "firstBugDate": "2023-09-18",
     "openAgeDistribution": [
       {
-        "count": 25,
+        "count": 11,
         "label": "0-7d"
       },
       {
-        "count": 87,
+        "count": 101,
         "label": "8-30d"
       },
       {
-        "count": 76,
+        "count": 72,
         "label": "31-90d"
       },
       {
-        "count": 48,
+        "count": 52,
         "label": "91-180d"
       },
       {
@@ -4986,7 +4994,7 @@
         "label": "High"
       },
       {
-        "count": 92,
+        "count": 90,
         "label": "Medium"
       },
       {
@@ -4994,7 +5002,7 @@
         "label": "Low"
       },
       {
-        "count": 59,
+        "count": 61,
         "label": "Unspecified"
       }
     ],
@@ -7859,6 +7867,10 @@
       {
         "date": "2026-12-25",
         "count": 368
+      },
+      {
+        "date": "2026-12-29",
+        "count": 368
       }
     ],
     "statusDistribution": [
@@ -7875,15 +7887,15 @@
         "label": "Todo"
       },
       {
-        "count": 7,
+        "count": 8,
         "label": "In progress"
       },
       {
-        "count": 34,
+        "count": 31,
         "label": "In review"
       },
       {
-        "count": 10,
+        "count": 12,
         "label": "Deploy ready"
       },
       {
@@ -9354,6 +9366,10 @@
         {
           "date": "2026-12-21",
           "count": 2
+        },
+        {
+          "date": "2026-12-29",
+          "count": 1
         }
       ],
       "createdSeries": [
@@ -11224,13 +11240,17 @@
         {
           "date": "2026-12-22",
           "count": 1
+        },
+        {
+          "date": "2026-12-29",
+          "count": 2
         }
       ],
-      "doneCount": 773,
+      "doneCount": 774,
       "firstBugDate": "2023-10-26",
       "openAgeDistribution": [
         {
-          "count": 1,
+          "count": 2,
           "label": "0-7d"
         },
         {
@@ -11260,7 +11280,7 @@
           "label": "High"
         },
         {
-          "count": 23,
+          "count": 22,
           "label": "Medium"
         },
         {
@@ -11268,11 +11288,11 @@
           "label": "Low"
         },
         {
-          "count": 19,
+          "count": 21,
           "label": "Unspecified"
         }
       ],
-      "remainingBugs": 102,
+      "remainingBugs": 103,
       "remainingSeries": [
         {
           "date": "2023-10-26",
@@ -13513,6 +13533,10 @@
         {
           "date": "2026-12-22",
           "count": 102
+        },
+        {
+          "date": "2026-12-29",
+          "count": 103
         }
       ],
       "statusDistribution": [
@@ -13529,7 +13553,7 @@
           "label": "Todo"
         },
         {
-          "count": 3,
+          "count": 4,
           "label": "In progress"
         },
         {
@@ -14242,6 +14266,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 1
+        },
+        {
+          "date": "2026-12-29",
           "count": 1
         }
       ],
@@ -15031,11 +15059,11 @@
           "count": 2
         }
       ],
-      "doneCount": 264,
+      "doneCount": 265,
       "firstBugDate": "2025-01-21",
       "openAgeDistribution": [
         {
-          "count": 1,
+          "count": 0,
           "label": "0-7d"
         },
         {
@@ -15043,11 +15071,11 @@
           "label": "8-30d"
         },
         {
-          "count": 4,
+          "count": 3,
           "label": "31-90d"
         },
         {
-          "count": 3,
+          "count": 4,
           "label": "91-180d"
         },
         {
@@ -15065,7 +15093,7 @@
           "label": "High"
         },
         {
-          "count": 9,
+          "count": 8,
           "label": "Medium"
         },
         {
@@ -15077,7 +15105,7 @@
           "label": "Unspecified"
         }
       ],
-      "remainingBugs": 24,
+      "remainingBugs": 23,
       "remainingSeries": [
         {
           "date": "2025-01-21",
@@ -16126,6 +16154,10 @@
         {
           "date": "2026-12-24",
           "count": 24
+        },
+        {
+          "date": "2026-12-29",
+          "count": 23
         }
       ],
       "statusDistribution": [
@@ -16146,7 +16178,7 @@
           "label": "In progress"
         },
         {
-          "count": 4,
+          "count": 3,
           "label": "In review"
         },
         {
@@ -18736,11 +18768,11 @@
       "firstBugDate": "2024-04-19",
       "openAgeDistribution": [
         {
-          "count": 16,
+          "count": 3,
           "label": "0-7d"
         },
         {
-          "count": 58,
+          "count": 71,
           "label": "8-30d"
         },
         {
@@ -20387,11 +20419,11 @@
           "label": "In progress"
         },
         {
-          "count": 23,
+          "count": 21,
           "label": "In review"
         },
         {
-          "count": 4,
+          "count": 6,
           "label": "Deploy ready"
         },
         {
@@ -23089,19 +23121,19 @@
       "firstBugDate": "2023-09-18",
       "openAgeDistribution": [
         {
-          "count": 7,
+          "count": 6,
           "label": "0-7d"
         },
         {
-          "count": 26,
+          "count": 27,
           "label": "8-30d"
         },
         {
-          "count": 27,
+          "count": 24,
           "label": "31-90d"
         },
         {
-          "count": 12,
+          "count": 15,
           "label": "91-180d"
         },
         {
@@ -24838,8 +24870,8 @@
       ]
     }
   },
-  "generatedAt": "2026-12-29T00:06:40.072Z",
-  "lastUpdated": "2026-12-29T00:06:40.072Z",
+  "generatedAt": "2026-12-30T00:06:35.423Z",
+  "lastUpdated": "2026-12-30T00:06:35.423Z",
   "teamKeys": [
     "CP",
     "PF",

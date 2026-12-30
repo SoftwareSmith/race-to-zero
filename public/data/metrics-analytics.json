@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T00:06:40.072Z",
-  "lastUpdated": "2026-12-29T00:06:40.072Z",
+  "generatedAt": "2026-12-30T00:06:35.423Z",
+  "lastUpdated": "2026-12-30T00:06:35.423Z",
   "bugs": [
     {
       "archivedAt": "2026-11-28",
@@ -5385,7 +5385,7 @@
       "updatedAt": "2026-01-19"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2024-08-01",
@@ -5398,7 +5398,7 @@
       "updatedAt": "2026-11-28"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2024-08-01",
@@ -8557,7 +8557,7 @@
       "updatedAt": "2026-12-06"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2024-10-23",
@@ -8843,7 +8843,7 @@
       "updatedAt": "2026-09-11"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2024-11-04",
@@ -9441,7 +9441,7 @@
       "updatedAt": "2026-11-09"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2024-11-29",
@@ -9766,7 +9766,7 @@
       "updatedAt": "2026-01-19"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": "2026-04-16",
       "createdAt": "2025-01-06",
@@ -23858,7 +23858,7 @@
       "updatedAt": "2026-09-22"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": "2026-01-27",
       "createdAt": "2026-01-27",
@@ -25249,7 +25249,7 @@
       "updatedAt": "2026-02-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-02-20",
@@ -25636,7 +25636,7 @@
       "stateName": "Backlog",
       "stateType": "backlog",
       "teamKey": "T1",
-      "updatedAt": "2026-07-29"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -25860,7 +25860,7 @@
       "updatedAt": "2026-05-07"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-03-04",
@@ -28694,7 +28694,7 @@
       "updatedAt": "2026-05-08"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-04-22",
@@ -28759,7 +28759,7 @@
       "updatedAt": "2026-04-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-04-23",
@@ -29614,7 +29614,7 @@
       "stateName": "Canceled",
       "stateType": "canceled",
       "teamKey": "T1",
-      "updatedAt": "2026-05-05"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": "2026-06-05",
@@ -29929,7 +29929,7 @@
       "updatedAt": "2026-05-21"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": "2026-05-26",
       "createdAt": "2026-05-11",
@@ -32334,7 +32334,7 @@
       "updatedAt": "2026-07-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": "2026-06-08",
       "createdAt": "2026-06-05",
@@ -33218,7 +33218,7 @@
       "updatedAt": "2026-06-25"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-06-17",
@@ -33231,7 +33231,7 @@
       "updatedAt": "2026-11-28"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-06-17",
@@ -33985,7 +33985,7 @@
       "updatedAt": "2026-11-06"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-06-25",
@@ -33995,7 +33995,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-11-28"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": "2026-11-28",
@@ -35519,7 +35519,7 @@
       "updatedAt": "2026-09-12"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-07-14",
@@ -36000,7 +36000,7 @@
       "updatedAt": "2026-07-28"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-07-28",
@@ -36104,7 +36104,7 @@
       "updatedAt": "2026-08-04"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-07-29",
@@ -36166,7 +36166,7 @@
       "stateName": "Duplicate",
       "stateType": "duplicate",
       "teamKey": "TA",
-      "updatedAt": "2026-08-10"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": "2026-11-28",
@@ -37365,7 +37365,7 @@
       "updatedAt": "2026-10-08"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-08-17",
@@ -37703,7 +37703,7 @@
       "updatedAt": "2026-08-27"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-08-25",
@@ -37794,7 +37794,7 @@
       "updatedAt": "2026-10-08"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-08-26",
@@ -37846,7 +37846,7 @@
       "updatedAt": "2026-09-02"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2026-12-29",
       "autoClosedAt": null,
       "canceledAt": "2026-09-10",
       "createdAt": "2026-08-26",
@@ -38129,7 +38129,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-11-28"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": "2026-11-28",
@@ -40469,7 +40469,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-10-11"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": "2026-12-03",
@@ -41639,7 +41639,7 @@
       "stateName": "Backlog",
       "stateType": "backlog",
       "teamKey": "CP",
-      "updatedAt": "2026-11-06"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": "2026-12-03",
@@ -42380,7 +42380,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "TA",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -43680,7 +43680,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -45383,7 +45383,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "TA",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -45643,7 +45643,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -45747,7 +45747,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46137,7 +46137,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46280,7 +46280,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46306,7 +46306,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46485,10 +46485,10 @@
       "completedAt": null,
       "dueDate": null,
       "priority": 4,
-      "stateName": "In Review",
+      "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46501,7 +46501,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46553,7 +46553,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-16"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46696,7 +46696,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46709,7 +46709,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46722,7 +46722,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46800,7 +46800,7 @@
       "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46852,7 +46852,7 @@
       "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -46904,7 +46904,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-17"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47086,7 +47086,7 @@
       "stateName": "Canceled",
       "stateType": "canceled",
       "teamKey": "T1",
-      "updatedAt": "2026-12-16"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47112,7 +47112,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-16"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47125,7 +47125,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "TA",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47294,7 +47294,7 @@
       "stateName": "In Review",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47359,7 +47359,7 @@
       "stateName": "Duplicate",
       "stateType": "duplicate",
       "teamKey": "T1",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47372,7 +47372,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47385,7 +47385,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "TA",
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47476,7 +47476,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47502,7 +47502,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47515,7 +47515,7 @@
       "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "TA",
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47541,7 +47541,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47645,7 +47645,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47658,7 +47658,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47671,7 +47671,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47684,7 +47684,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47697,7 +47697,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47772,10 +47772,10 @@
       "completedAt": null,
       "dueDate": null,
       "priority": 0,
-      "stateName": "In Review",
+      "stateName": "Ready to deploy",
       "stateType": "started",
       "teamKey": "T1",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47834,13 +47834,13 @@
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-12-22",
-      "completedAt": null,
+      "completedAt": "2026-12-29",
       "dueDate": null,
       "priority": 3,
-      "stateName": "In Progress",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "CP",
-      "updatedAt": "2026-12-22"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47853,7 +47853,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "T1",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47905,7 +47905,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "TA",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47957,7 +47957,7 @@
       "stateName": "Todo",
       "stateType": "unstarted",
       "teamKey": "TA",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
@@ -47983,20 +47983,46 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "PF",
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-29"
     },
     {
       "archivedAt": null,
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-12-24",
-      "completedAt": null,
+      "completedAt": "2026-12-29",
       "dueDate": null,
       "priority": 3,
-      "stateName": "In Review",
-      "stateType": "started",
+      "stateName": "Done",
+      "stateType": "completed",
       "teamKey": "PF",
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-29",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 0,
+      "stateName": "In Progress",
+      "stateType": "started",
+      "teamKey": "CP",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-29",
+      "completedAt": null,
+      "dueDate": null,
+      "priority": 0,
+      "stateName": "In Progress",
+      "stateType": "started",
+      "teamKey": "CP",
+      "updatedAt": "2026-12-29"
     }
   ]
 }
