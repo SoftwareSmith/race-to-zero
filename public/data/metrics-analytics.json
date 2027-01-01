@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T00:06:18.956Z",
-  "lastUpdated": "2026-12-31T00:06:18.957Z",
+  "generatedAt": "2027-01-01T00:07:20.680Z",
+  "lastUpdated": "2027-01-01T00:07:20.680Z",
   "bugs": [
     {
       "archivedAt": "2026-11-28",
@@ -41535,7 +41535,7 @@
       "stateName": "Backlog",
       "stateType": "backlog",
       "teamKey": "PF",
-      "updatedAt": "2026-10-28"
+      "updatedAt": "2026-12-31"
     },
     {
       "archivedAt": "2026-12-17",
@@ -47393,6 +47393,19 @@
       "canceledAt": null,
       "createdAt": "2026-12-18",
       "completedAt": null,
+      "dueDate": null,
+      "priority": 2,
+      "stateName": "In Review",
+      "stateType": "started",
+      "teamKey": "PF",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "archivedAt": null,
+      "autoClosedAt": null,
+      "canceledAt": null,
+      "createdAt": "2026-12-18",
+      "completedAt": null,
       "dueDate": "2026-12-25",
       "priority": 2,
       "stateName": "In Progress",
@@ -47996,7 +48009,7 @@
       "stateName": "In Progress",
       "stateType": "started",
       "teamKey": "CP",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-31"
     },
     {
       "archivedAt": null,
