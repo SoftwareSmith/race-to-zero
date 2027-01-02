@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T00:07:20.680Z",
-  "lastUpdated": "2027-01-01T00:07:20.680Z",
+  "generatedAt": "2027-01-02T00:06:07.175Z",
+  "lastUpdated": "2027-01-02T00:06:07.176Z",
   "bugs": [
     {
       "archivedAt": "2026-11-28",
@@ -419,7 +419,7 @@
       "updatedAt": "2025-06-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": "2026-12-01",
       "createdAt": "2024-04-05",
@@ -34011,7 +34011,7 @@
       "updatedAt": "2026-11-28"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-06-25",
@@ -35883,7 +35883,7 @@
       "updatedAt": "2026-08-12"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-07-24",
@@ -36078,7 +36078,7 @@
       "updatedAt": "2026-10-11"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-07-29",
@@ -38262,7 +38262,7 @@
       "updatedAt": "2026-09-04"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-09-04",
@@ -38834,7 +38834,7 @@
       "updatedAt": "2026-10-01"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-09-08",
@@ -39562,7 +39562,7 @@
       "updatedAt": "2026-11-03"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-09-16",
@@ -41083,7 +41083,7 @@
       "updatedAt": "2026-10-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-10-19",
@@ -41161,7 +41161,7 @@
       "updatedAt": "2026-10-28"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-10-21",
@@ -41317,7 +41317,7 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": "2026-11-20",
       "createdAt": "2026-10-23",
@@ -41369,7 +41369,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-10-26",
@@ -41379,7 +41379,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "TA",
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2027-01-01"
     },
     {
       "archivedAt": "2026-12-03",
@@ -41395,7 +41395,7 @@
       "updatedAt": "2026-10-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-10-27",
@@ -41551,7 +41551,7 @@
       "updatedAt": "2026-11-03"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": "2026-11-13",
       "createdAt": "2026-10-28",
@@ -41733,7 +41733,7 @@
       "updatedAt": "2026-11-03"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-03",
@@ -41785,7 +41785,7 @@
       "updatedAt": "2026-11-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-03",
@@ -41824,7 +41824,7 @@
       "updatedAt": "2026-11-09"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-03",
@@ -41902,7 +41902,7 @@
       "updatedAt": "2026-12-17"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-04",
@@ -42149,7 +42149,7 @@
       "updatedAt": "2026-11-17"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-10",
@@ -42188,7 +42188,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-10",
@@ -42461,7 +42461,7 @@
       "updatedAt": "2026-11-12"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-12",
@@ -42487,7 +42487,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-12",
@@ -42500,7 +42500,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-12",
@@ -42513,7 +42513,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-12",
@@ -42539,7 +42539,7 @@
       "updatedAt": "2026-11-13"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-12",
@@ -42591,7 +42591,7 @@
       "updatedAt": "2026-12-13"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-13",
@@ -42604,7 +42604,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-13",
@@ -42630,7 +42630,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-13",
@@ -42643,7 +42643,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-13",
@@ -42877,7 +42877,7 @@
       "updatedAt": "2026-11-16"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-16",
@@ -42903,7 +42903,7 @@
       "updatedAt": "2026-11-16"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-16",
@@ -42929,7 +42929,7 @@
       "updatedAt": "2026-12-08"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-16",
@@ -43007,7 +43007,7 @@
       "updatedAt": "2026-11-19"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-17",
@@ -43020,7 +43020,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-17",
@@ -43033,7 +43033,7 @@
       "updatedAt": "2026-11-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-17",
@@ -43046,7 +43046,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-17",
@@ -43150,7 +43150,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": "2026-11-18",
       "createdAt": "2026-11-18",
@@ -43228,7 +43228,7 @@
       "updatedAt": "2026-12-08"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-18",
@@ -43319,7 +43319,7 @@
       "updatedAt": "2026-11-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43345,7 +43345,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43371,7 +43371,7 @@
       "updatedAt": "2026-12-17"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43384,7 +43384,7 @@
       "updatedAt": "2026-11-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43397,7 +43397,7 @@
       "updatedAt": "2026-11-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43410,7 +43410,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43436,7 +43436,7 @@
       "updatedAt": "2026-11-19"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43449,7 +43449,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43462,7 +43462,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43514,7 +43514,7 @@
       "updatedAt": "2026-11-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43579,7 +43579,7 @@
       "updatedAt": "2026-12-09"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43592,7 +43592,7 @@
       "updatedAt": "2026-11-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43605,7 +43605,7 @@
       "updatedAt": "2026-11-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43618,7 +43618,7 @@
       "updatedAt": "2026-11-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-19",
@@ -43670,7 +43670,7 @@
       "updatedAt": "2026-12-29"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43696,7 +43696,7 @@
       "updatedAt": "2026-12-18"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43709,7 +43709,7 @@
       "updatedAt": "2026-11-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43735,7 +43735,7 @@
       "updatedAt": "2026-12-17"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43748,7 +43748,7 @@
       "updatedAt": "2026-11-25"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43761,7 +43761,7 @@
       "updatedAt": "2026-11-20"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43774,7 +43774,7 @@
       "updatedAt": "2026-11-24"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43787,7 +43787,7 @@
       "updatedAt": "2026-11-25"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43813,7 +43813,7 @@
       "updatedAt": "2026-11-25"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43826,7 +43826,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43839,7 +43839,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43849,10 +43849,10 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2027-01-01"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43878,7 +43878,7 @@
       "updatedAt": "2026-12-07"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43888,7 +43888,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2027-01-01"
     },
     {
       "archivedAt": null,
@@ -43969,7 +43969,7 @@
       "updatedAt": "2026-12-18"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-20",
@@ -43995,7 +43995,7 @@
       "updatedAt": "2026-12-07"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-21",
@@ -44008,7 +44008,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-21",
@@ -44034,7 +44034,7 @@
       "updatedAt": "2026-12-21"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-22",
@@ -44060,7 +44060,7 @@
       "updatedAt": "2026-12-15"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": "2026-11-22",
       "createdAt": "2026-11-22",
@@ -44125,7 +44125,7 @@
       "updatedAt": "2026-12-08"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-22",
@@ -44151,7 +44151,7 @@
       "updatedAt": "2026-12-02"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-22",
@@ -44229,7 +44229,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44294,7 +44294,7 @@
       "updatedAt": "2026-12-03"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44307,7 +44307,7 @@
       "updatedAt": "2026-11-27"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44320,7 +44320,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44333,7 +44333,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44346,7 +44346,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44359,7 +44359,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44372,7 +44372,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44385,7 +44385,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": "2026-11-23",
       "createdAt": "2026-11-23",
@@ -44450,7 +44450,7 @@
       "updatedAt": "2026-11-25"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44502,7 +44502,7 @@
       "updatedAt": "2026-11-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44515,7 +44515,7 @@
       "updatedAt": "2026-11-26"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-23",
@@ -44554,7 +44554,7 @@
       "updatedAt": "2026-12-17"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-24",
@@ -44603,7 +44603,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2027-01-01"
     },
     {
       "archivedAt": null,
@@ -44697,7 +44697,7 @@
       "updatedAt": "2026-12-11"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-24",
@@ -44710,7 +44710,7 @@
       "updatedAt": "2026-11-27"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-24",
@@ -44723,7 +44723,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-24",
@@ -44840,7 +44840,7 @@
       "updatedAt": "2026-11-25"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-25",
@@ -44905,7 +44905,7 @@
       "updatedAt": "2026-12-25"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-25",
@@ -44996,7 +44996,7 @@
       "updatedAt": "2026-12-23"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-25",
@@ -45035,7 +45035,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-26",
@@ -45048,7 +45048,7 @@
       "updatedAt": "2026-11-27"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-26",
@@ -45061,7 +45061,7 @@
       "updatedAt": "2026-11-30"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": "2026-11-27",
       "createdAt": "2026-11-26",
@@ -45074,7 +45074,7 @@
       "updatedAt": "2026-11-27"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-26",
@@ -45087,7 +45087,7 @@
       "updatedAt": "2026-11-27"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-26",
@@ -45097,7 +45097,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2027-01-01"
     },
     {
       "archivedAt": null,
@@ -45152,7 +45152,7 @@
       "updatedAt": "2026-12-22"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": "2026-11-27",
       "createdAt": "2026-11-26",
@@ -45474,7 +45474,7 @@
       "stateName": "Done",
       "stateType": "completed",
       "teamKey": "T1",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2027-01-01"
     },
     {
       "archivedAt": null,
@@ -45529,7 +45529,7 @@
       "updatedAt": "2026-12-03"
     },
     {
-      "archivedAt": null,
+      "archivedAt": "2027-01-01",
       "autoClosedAt": null,
       "canceledAt": null,
       "createdAt": "2026-11-30",
